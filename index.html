@@ -6,18 +6,20 @@
     <title>Goat Phone — o celular completo para o seu servidor FiveM</title>
     <meta
       name="description"
-      content="Goat Phone é um celular para FiveM com visual de iPhone, mais de quinze apps, redes sociais com banco de dados e compatibilidade com vRP, ESX, QBCore ou standalone."
+      content="Goat Phone é um celular para FiveM com o visual do iOS 26, vinte apps nativos, banco, namoro, corridas, redes sociais com banco de dados e compatibilidade com vRP, ESX, QBCore ou standalone."
     />
     <meta property="og:title" content="Goat Phone — celular para FiveM" />
     <meta
       property="og:description"
-      content="Visual de iPhone, TokTok, Goatgram, Zap, Spotifree, Darkweb e muito mais. Funciona em qualquer framework."
+      content="Visual do iOS 26, GoatClips, GoatLens, GoatChat, GoatBank, GoatMatch, GoatRide, GoatSound, Darkweb e muito mais. Funciona em qualquer framework."
     />
     <meta property="og:image" content="assets/tela-home.webp" />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
@@ -25,15 +27,14 @@
   <body>
     <header class="topbar">
       <a class="brand" href="#inicio">
-        <span class="brand-mark">G</span>
-        Goat Phone
+        <img class="brand-logo" src="assets/logo.svg" alt="Goat Phone" width="150" height="40" />
       </a>
       <nav class="topnav">
+        <a href="#novidades">Novidades</a>
         <a href="#apps">Apps</a>
-        <a href="#spotifree">Spotifree</a>
+        <a href="#spotifree">GoatSound</a>
         <a href="#sdk">Apps próprios</a>
         <a href="#frameworks">Frameworks</a>
-        <a href="#recursos">Recursos</a>
         <a href="vindo-do-lb-jester.html">Vindo do LB/Jester?</a>
         <a href="docs/index.html">Documentação</a>
         <a class="button button-small" href="#adquirir">Adquirir</a>
@@ -46,23 +47,23 @@
           <p class="eyebrow">Celular para FiveM</p>
           <h1>O celular que o seu servidor merecia.</h1>
           <p class="lead">
-            Visual de iPhone, redes sociais de verdade e mais de quinze apps prontos. Instale em
-            vRP, ESX, QBCore ou standalone e entregue aos jogadores um aparelho que eles vão querer
-            usar o tempo todo.
+            O visual do iOS 26, redes sociais de verdade, banco com Pix, app de namoro, corridas e
+            vinte apps prontos. Instale em vRP, ESX, QBCore ou standalone e entregue aos jogadores
+            um aparelho que eles vão querer usar o tempo todo.
           </p>
           <div class="hero-actions">
             <a class="button" href="#adquirir">Quero o Goat Phone</a>
             <a class="button button-ghost" href="#apps">Ver os apps</a>
           </div>
           <ul class="hero-facts">
-            <li><strong>15+</strong> apps nativos</li>
+            <li><strong>20</strong> apps nativos</li>
             <li><strong>3</strong> idiomas</li>
             <li><strong>4</strong> frameworks</li>
           </ul>
         </div>
         <div class="hero-phones" aria-hidden="true">
           <div class="phone phone-back">
-            <img src="assets/tela-toktok.webp" alt="" />
+            <img src="assets/tela-tocando-agora.webp" alt="" />
           </div>
           <div class="phone phone-front">
             <img src="assets/tela-home.webp" alt="" />
@@ -86,7 +87,68 @@
         ></video>
       </section>
 
-      <section class="section" id="apps">
+      <section class="section" id="novidades">
+        <div class="section-head">
+          <p class="eyebrow">Novidades</p>
+          <h2>Cada vez mais completo.</h2>
+          <p>
+            Desde a pré-venda o Goat Phone ganhou três apps novos e dezenas de funções nos que já
+            existiam. Tudo entra na sua licença, sem custo extra.
+          </p>
+        </div>
+        <div class="features">
+          <article>
+            <h3>Relógio <span class="tag">novo</span></h3>
+            <p>Alarmes com repetição e soneca, timer que aparece na Ilha Dinâmica, cronômetro com voltas e relógio mundial.</p>
+          </article>
+          <article>
+            <h3>GoatBank <span class="tag">novo</span></h3>
+            <p>Saldo, extrato, cobranças, comprovantes, Área Pix com chaves, limite diário e resumo do mês.</p>
+          </article>
+          <article>
+            <h3>GoatMatch <span class="tag">novo</span></h3>
+            <p>Perfil com fotos e interesses, descobrir arrastando, match, conversas com busca e curtida em mensagem.</p>
+          </article>
+          <article>
+            <h3>GoatRide</h3>
+            <p>Categorias de carro, tempo ao vivo, código de embarque, recibo, gorjeta depois, elogios, ganhos por dia e preço dinâmico.</p>
+          </article>
+          <article>
+            <h3>GoatSound</h3>
+            <p>Jam para ouvir junto em tempo real, playlist colaborativa, perfis, seguir pessoas e playlists públicas.</p>
+          </article>
+          <article>
+            <h3>GoatChat</h3>
+            <p>Conversa viva no estilo do WhatsApp, convite para grupo por link e Pix direto na conversa.</p>
+          </article>
+          <article>
+            <h3>GoatLens</h3>
+            <p>Curtidas e compartilhamento de story, figurinhas de pergunta e contagem, Instants, coleções e busca em abas.</p>
+          </article>
+          <article>
+            <h3>GoatFeed</h3>
+            <p>Chat com digitando, edição e mensagem de voz, grupos, comunidades, listas, vídeo, GIF e agendamento de posts.</p>
+          </article>
+          <article>
+            <h3>GoatClips</h3>
+            <p>Perfil completo e comentários com curtir, fixar, apagar e responder, além das interações no feed.</p>
+          </article>
+          <article>
+            <h3>Darkweb</h3>
+            <p>Vitrine do vendedor no perfil, caixa de entrada por identidade, busca, paginação e painel admin com evidências.</p>
+          </article>
+          <article>
+            <h3>Tocando Agora</h3>
+            <p>A música aparece sozinha na tela de bloqueio, na Central de Controle e na Ilha Dinâmica, com botões.</p>
+          </article>
+          <article>
+            <h3>Sistema</h3>
+            <p>Telas de bloqueio editáveis com widgets, backup do celular, app Buscar e consumo de dados por app na Operadora.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="apps">
         <div class="section-head">
           <p class="eyebrow">Apps</p>
           <h2>Tudo que um celular de verdade tem.</h2>
@@ -97,45 +159,45 @@
         </div>
         <div class="showcase">
           <article class="showcase-item">
-            <div class="phone phone-card"><img src="assets/tela-toktok.webp" alt="Feed do TokTok" /></div>
+            <div class="phone phone-card"><img src="assets/tela-toktok.webp" alt="Feed do GoatClips" /></div>
             <div class="showcase-copy">
-              <h3>TokTok</h3>
-              <p>Vídeos curtos com estúdio, efeitos, música, dueto, costura, LIVE com presentes e loja.</p>
+              <h3>GoatClips</h3>
+              <p>Vídeos curtos com estúdio, efeitos, música, dueto, costura, LIVE com presentes, loja e comentários com respostas.</p>
             </div>
           </article>
           <article class="showcase-item">
-            <div class="phone phone-card"><img src="assets/tela-goatgram.webp" alt="Feed do Goatgram" /></div>
+            <div class="phone phone-card"><img src="assets/tela-goatgram.webp" alt="Feed do GoatLens" /></div>
             <div class="showcase-copy">
-              <h3>Goatgram</h3>
-              <p>Feed, stories, reels, direct, notas e transmissões ao vivo com a cara que todo mundo conhece.</p>
+              <h3>GoatLens</h3>
+              <p>Feed, stories com figurinhas, reels, direct, Instants, notas e transmissões ao vivo com a cara que todo mundo conhece.</p>
             </div>
           </article>
           <article class="showcase-item">
-            <div class="phone phone-card"><img src="assets/tela-zap.webp" alt="Conversas do Zap" /></div>
+            <div class="phone phone-card"><img src="assets/tela-zap.webp" alt="Conversas do GoatChat" /></div>
             <div class="showcase-copy">
-              <h3>Zap</h3>
-              <p>Conversas, grupos, status de 24 horas, confirmação de leitura e ligações pelo app.</p>
+              <h3>GoatChat</h3>
+              <p>Conversas, grupos com convite por link, status de 24 horas, Pix na conversa, confirmação de leitura e ligações.</p>
             </div>
           </article>
           <article class="showcase-item">
-            <div class="phone phone-card"><img src="assets/tela-goatride.webp" alt="Pedido de corrida no Goat Ride" /></div>
+            <div class="phone phone-card"><img src="assets/tela-goatride.webp" alt="Escolha da categoria no GoatRide" /></div>
             <div class="showcase-copy">
-              <h3>Goat Ride</h3>
-              <p>Corridas entre jogadores, como passageiro ou motorista, com mapa, preço fechado e gorjeta.</p>
+              <h3>GoatRide</h3>
+              <p>Corridas entre jogadores, como passageiro ou motorista, com categorias, mapa ao vivo, preço fechado e gorjeta.</p>
             </div>
           </article>
           <article class="showcase-item">
-            <div class="phone phone-card"><img src="assets/tela-spotifree.webp" alt="Início do Spotifree" /></div>
+            <div class="phone phone-card"><img src="assets/tela-spotifree.webp" alt="Início do GoatSound" /></div>
             <div class="showcase-copy">
-              <h3>Spotifree</h3>
-              <p>Música do YouTube no celular, no som do carro ou numa caixa de som na mão, sem script de som à parte.</p>
+              <h3>GoatSound</h3>
+              <p>Música do YouTube no celular, no som do carro ou numa caixa de som na mão, com Jam para ouvir junto.</p>
             </div>
           </article>
           <article class="showcase-item">
             <div class="phone phone-card"><img src="assets/tela-darkweb.webp" alt="Mercado da Darkweb" /></div>
             <div class="showcase-copy">
               <h3>Darkweb</h3>
-              <p>Identidades anônimas, mercado com garantia, contratos, canais e reputação.</p>
+              <p>Identidades anônimas, mercado com garantia, vitrine do vendedor, contratos, canais e reputação.</p>
             </div>
           </article>
           <article class="showcase-item">
@@ -146,54 +208,127 @@
             </div>
           </article>
           <article class="showcase-item">
-            <div class="phone phone-card"><img src="assets/tela-piu.webp" alt="Feed do Piu" /></div>
+            <div class="phone phone-card"><img src="assets/tela-piu.webp" alt="Feed do GoatFeed" /></div>
             <div class="showcase-copy">
-              <h3>Piu</h3>
-              <p>Posts curtos, seguidores, busca e assuntos do momento da cidade.</p>
+              <h3>GoatFeed</h3>
+              <p>Posts curtos com vídeo e GIF, comunidades, listas, chat com mensagem de voz e assuntos do momento da cidade.</p>
             </div>
           </article>
           <article class="showcase-item">
             <div class="phone phone-card"><img src="assets/tela-operadora.webp" alt="App da Operadora" /></div>
             <div class="showcase-copy">
               <h3>Operadora e sinal</h3>
-              <p>Plano de dados pago, cobertura por antenas, Wi-Fi e bateria. Cada um liga quando você quiser.</p>
+              <p>Plano de dados pago, consumo por app, cobertura por antenas, Wi-Fi e bateria. Cada um liga quando você quiser.</p>
+            </div>
+          </article>
+          <article class="showcase-item">
+            <div class="phone phone-card"><img src="assets/tela-goatbank.webp" alt="Início do GoatBank" /></div>
+            <div class="showcase-copy">
+              <h3>GoatBank</h3>
+              <p>Banco do celular com Pix por chave, cobranças, comprovantes e extrato ligados ao dinheiro do servidor.</p>
+            </div>
+          </article>
+          <article class="showcase-item">
+            <div class="phone phone-card"><img src="assets/tela-goatmatch.webp" alt="Descobrir do GoatMatch" /></div>
+            <div class="showcase-copy">
+              <h3>GoatMatch</h3>
+              <p>App de namoro da cidade: perfil com fotos, descobrir arrastando, match e conversas.</p>
+            </div>
+          </article>
+          <article class="showcase-item">
+            <div class="phone phone-card"><img src="assets/tela-relogio.webp" alt="Alarmes do Relógio" /></div>
+            <div class="showcase-copy">
+              <h3>Relógio</h3>
+              <p>Alarmes, timer na Ilha Dinâmica, cronômetro e relógio mundial, como no iPhone.</p>
             </div>
           </article>
         </div>
         <p class="apps-more">
-          E ainda: Câmera com selfie, poses e vídeo, Fotos, Contatos, Notas, Calculadora, código de
-          desbloqueio, sons e toques, papéis de parede, pastas e widgets na tela inicial.
+          E ainda: Buscar para localizar o aparelho, backup do celular, Câmera com selfie, poses e
+          vídeo, Fotos, Contatos, Notas, Calculadora, código de desbloqueio, sons e toques, telas de
+          bloqueio editáveis, papéis de parede, pastas e widgets na tela inicial.
         </p>
       </section>
 
-      <section class="section ride-section" id="goat-ride">
+      <section class="section" id="goatbank">
         <div class="section-head">
-          <p class="eyebrow">Goat Ride</p>
-          <h2>O app de corridas da cidade.</h2>
+          <p class="eyebrow">GoatBank</p>
+          <h2>Pix de verdade, dentro do jogo.</h2>
           <p>
-            Um jogador pede, outro aceita e dirige. Passageiro e motorista no mesmo app, com o mapa
-            do GTA, posição em tempo real, GPS até o embarque e dinheiro pela economia do servidor.
+            O dinheiro do banco do servidor aparece no celular. Os jogadores mandam Pix por chave,
+            cobram, guardam o comprovante e acompanham o mês, tudo pela economia que você já usa.
           </p>
         </div>
         <div class="ride-grid">
           <figure>
-            <div class="phone phone-card"><img src="assets/tela-goatride.webp" alt="Escolha da corrida com preço fechado" /></div>
-            <figcaption><strong>Preço fechado</strong>Destino no mapa, valor antes de pedir e pagamento na carteira ou no banco.</figcaption>
+            <div class="phone phone-card"><img src="assets/tela-goatbank.webp" alt="Saldo e movimentações do GoatBank" /></div>
+            <figcaption><strong>Conta completa</strong>Saldo, carteira, depósito, saque, extrato com filtros, comprovantes e resumo do mês.</figcaption>
+          </figure>
+          <figure>
+            <div class="phone phone-card"><img src="assets/tela-goatbank-pix.webp" alt="Área Pix com chaves cadastradas" /></div>
+            <figcaption><strong>Área Pix</strong>Chave por celular ou aleatória, transferência por chave e limite diário configurável.</figcaption>
+          </figure>
+          <figure>
+            <div class="phone phone-card"><img src="assets/tela-zap-conversa.webp" alt="Pedido de Pix numa conversa do GoatChat" /></div>
+            <figcaption><strong>Pix na conversa</strong>Peça ou pague um Pix sem sair do GoatChat. Entra no extrato e nas cobranças do banco.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="goatmatch">
+        <div class="section-head">
+          <p class="eyebrow">GoatMatch e Relógio</p>
+          <h2>Apps novos para o dia a dia da cidade.</h2>
+          <p>
+            Um app de namoro para criar história entre os jogadores e o Relógio do iPhone, com
+            alarmes, timer e cronômetro.
+          </p>
+        </div>
+        <div class="ride-grid">
+          <figure>
+            <div class="phone phone-card"><img src="assets/tela-goatmatch.webp" alt="Perfil no descobrir do GoatMatch" /></div>
+            <figcaption><strong>Descobrir</strong>Perfis com fotos, interesses e distância. Arraste para curtir, passar ou dar super like.</figcaption>
+          </figure>
+          <figure>
+            <div class="phone phone-card"><img src="assets/tela-goatmatch-conversas.webp" alt="Matches e conversas do GoatMatch" /></div>
+            <figcaption><strong>Match e conversa</strong>Matches novos, conversas com busca e curtida em mensagem, bloqueio e denúncia.</figcaption>
+          </figure>
+          <figure>
+            <div class="phone phone-card"><img src="assets/tela-relogio-timer.webp" alt="Timer do Relógio" /></div>
+            <figcaption><strong>Relógio</strong>Alarmes com soneca, timer que segue na Ilha Dinâmica, cronômetro com voltas e fusos do mundo.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section ride-section" id="goat-ride">
+        <div class="section-head">
+          <p class="eyebrow">GoatRide</p>
+          <h2>O app de corridas da cidade.</h2>
+          <p>
+            Um jogador pede, outro aceita e dirige. Passageiro e motorista no mesmo app, com o mapa
+            do GTA, posição em tempo real, GPS até o embarque e dinheiro pela economia do servidor.
+            Com a cidade vazia, motoristas e passageiros automáticos mantêm o app vivo.
+          </p>
+        </div>
+        <div class="ride-grid">
+          <figure>
+            <div class="phone phone-card"><img src="assets/tela-goatride.webp" alt="Escolha da categoria com preço fechado" /></div>
+            <figcaption><strong>Categorias e preço</strong>Goat, Conforto e XL com valor antes de pedir, preço dinâmico na demanda e pagamento na carteira ou no banco.</figcaption>
           </figure>
           <figure>
             <div class="phone phone-card"><img src="assets/tela-goatride-corrida.webp" alt="Motorista a caminho" /></div>
-            <figcaption><strong>Corrida ao vivo</strong>Motorista, veículo e placa, mensagem e ligação direto do app.</figcaption>
+            <figcaption><strong>Corrida ao vivo</strong>Tempo de chegada, código de embarque, veículo e placa, segurança, mensagem e ligação.</figcaption>
           </figure>
           <figure>
             <div class="phone phone-card"><img src="assets/tela-goatride-motorista.webp" alt="Oferta de corrida para o motorista" /></div>
-            <figcaption><strong>Modo motorista</strong>Ofertas por perto, taxa de cancelamento, avaliação com gorjeta, histórico e ganhos.</figcaption>
+            <figcaption><strong>Modo motorista</strong>Ofertas por perto, taxa de aceite, elogios na avaliação, recibo, gorjeta depois e ganhos por dia.</figcaption>
           </figure>
         </div>
       </section>
 
       <section class="section section-alt" id="spotifree">
         <div class="section-head">
-          <p class="eyebrow">Spotifree</p>
+          <p class="eyebrow">GoatSound</p>
           <h2>O som do servidor já vem no celular.</h2>
           <p>
             Música no celular, no som do carro e numa caixa de som na mão, tocando para quem está
@@ -203,11 +338,11 @@
         </div>
         <div class="ride-grid">
           <figure>
-            <div class="phone phone-card"><img src="assets/tela-spotifree.webp" alt="Início do Spotifree com mixes e mini player" /></div>
-            <figcaption><strong>Qualquer música</strong>Busca no YouTube e no Audius, curtidas, playlists, mixes do jogador e tela inicial que se renova sozinha.</figcaption>
+            <div class="phone phone-card"><img src="assets/tela-spotifree-jam.webp" alt="Jam do GoatSound com a fila de músicas" /></div>
+            <figcaption><strong>Jam</strong>Amigos ouvem junto em tempo real e montam a fila juntos. Playlists também podem ser colaborativas.</figcaption>
           </figure>
           <figure>
-            <div class="phone phone-card"><img src="assets/tela-spotifree-carro.webp" alt="Spotifree conectado ao som do carro" /></div>
+            <div class="phone phone-card"><img src="assets/tela-spotifree-carro.webp" alt="GoatSound conectado ao som do carro" /></div>
             <figcaption><strong>Som do carro</strong>Conecta no veículo e todos que estão dentro ouvem. Quem está fora escuta baixo, e mais baixo ainda com o carro fechado.</figcaption>
           </figure>
           <figure>
@@ -309,8 +444,8 @@
         </div>
         <div class="features">
           <article>
-            <h3>Visual de iPhone</h3>
-            <p>Tela de bloqueio, central de controle, Dynamic Island, pastas e widgets fiéis ao iOS.</p>
+            <h3>Visual do iOS 26</h3>
+            <p>Vidro líquido, telas de bloqueio editáveis, Central de Controle, Ilha Dinâmica com Tocando Agora, pastas e widgets.</p>
           </article>
           <article>
             <h3>Tudo salvo no banco</h3>
@@ -318,7 +453,7 @@
           </article>
           <article>
             <h3>Tempo real</h3>
-            <p>Mensagens, curtidas, seguidores e chamadas chegam na hora, com notificação no aparelho.</p>
+            <p>Mensagens, digitando, curtidas, Pix e chamadas chegam na hora, com notificação no aparelho.</p>
           </article>
           <article>
             <h3>Fotos e vídeos</h3>
@@ -346,22 +481,22 @@
         <ul class="perf">
           <li><strong>0,00 ms</strong><span>celular fechado</span></li>
           <li><strong>0,01 ms</strong><span>celular aberto</span></li>
-          <li><strong>0,01 ms</strong><span>vídeo tocando no TokTok</span></li>
+          <li><strong>0,01 ms</strong><span>vídeo tocando no GoatClips</span></li>
         </ul>
       </section>
 
       <section class="section gallery-section">
         <div class="gallery">
           <div class="phone phone-card"><img src="assets/tela-lock.webp" alt="Tela de bloqueio com notificações" /></div>
-          <div class="phone phone-card"><img src="assets/tela-controle.webp" alt="Central de controle" /></div>
+          <div class="phone phone-card"><img src="assets/tela-controle.webp" alt="Central de Controle" /></div>
           <div class="phone phone-card"><img src="assets/tela-home.webp" alt="Tela inicial com widgets" /></div>
-          <div class="phone phone-card"><img src="assets/tela-wifi.webp" alt="Wi-Fi nos Ajustes" /></div>
+          <div class="phone phone-card"><img src="assets/tela-relogio-mundial.webp" alt="Relógio mundial" /></div>
         </div>
       </section>
 
       <section class="cta" id="adquirir">
         <h2>Leve o Goat Phone para o seu servidor.</h2>
-        <p>Pré-venda aberta nas lojas parceiras do Discord. Licença com atualizações, suporte na instalação e documentação para a sua equipe.</p>
+        <p>Pré-venda aberta na loja oficial e nas lojas parceiras do Discord. Licença com atualizações, suporte na instalação e documentação para a sua equipe.</p>
         <div class="cta-prices">
           <div><strong>R$ 800</strong><span>licença vitalícia</span></div>
           <div><strong>R$ 200</strong><span>licença mensal</span></div>
@@ -371,14 +506,15 @@
           <a href="vindo-do-lb-jester.html">R$ 100 de desconto na vitalícia</a>
         </p>
         <div class="cta-actions">
-          <a class="button" href="https://discord.gg/nSWrYVPFM" target="_blank" rel="noopener" data-buy-link>Comprar na pdr</a>
+          <a class="button button-gold" href="https://discord.gg/Pzf8NfMnnh" target="_blank" rel="noopener" data-store-link>Comprar na loja oficial</a>
+          <a class="button button-ghost" href="https://discord.gg/nSWrYVPFM" target="_blank" rel="noopener" data-buy-link>Comprar na pdr</a>
           <a class="button button-ghost" href="https://discord.gg/STuVtdvbc" target="_blank" rel="noopener" data-buy-link>Comprar na Denver Studio</a>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <span>© Goat Phone</span>
+      <img class="footer-logo" src="assets/logo-simbolo.svg" alt="Goat Phone" width="28" height="28" />
       <a href="docs/index.html">Documentação</a>
       <span>Feito para FiveM</span>
     </footer>
