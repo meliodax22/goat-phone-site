@@ -1,0 +1,7 @@
+:HL["/goat-phone-site/_next/static/chunks/32i4v3omyyjos.css","style"]
+:HL["/goat-phone-site/_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"id","t":"d","k":"messages","s":[]},"h":131168,"c":"$Q4"}]]
+2:[["children",{"s":"apps","h":262208,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"pt-br","s":[]},"h":393264,"c":"$Q2"}]]
+0:{"b":"7lpMFvZAZ2cYIir1jxCnz","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
