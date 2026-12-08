@@ -1,0 +1,5 @@
+:HL["/goat-phone-site/_next/static/chunks/1cw3511f6w_xg.css","style"]
+:HL["/goat-phone-site/_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":128}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"h":48,"c":"$Q2"}]]
+0:{"b":"53e6z1CLBi7BriQMTTFxx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

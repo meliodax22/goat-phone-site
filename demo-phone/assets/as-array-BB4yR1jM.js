@@ -1,0 +1,1 @@
+var e=e=>Array.isArray(e)?e:[];export{e as t};

@@ -1,0 +1,1 @@
+import{B as e,tt as t}from"./use-t-BexYZPia.js";var n=t()(t=>({items:[],push:n=>{e.getState().mutedApps.includes(n.appId)||t(e=>({items:[{...n,receivedAt:Date.now()},...e.items.filter(e=>e.id!==n.id)].slice(0,50)}))},dismiss:e=>t(t=>({items:t.items.filter(t=>t.id!==e)})),clear:()=>t({items:[]})}));export{n as t};

@@ -1,0 +1,1 @@
+import{i as e}from"./photos-1AMXm2bV.js";var t=t=>Array.from({length:t?8:12},(t,n)=>{let r=e();return{id:`gif-${n}`,url:r,preview:r,width:220,height:160+n%3*30}});export{t as createMockGifs};

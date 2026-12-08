@@ -1,0 +1,1 @@
+var e=(e,t)=>Math.round(Math.hypot(t.x-e.x,t.y-e.y)*1.4/15),t=e=>{let t=Math.max(0,Math.floor(e/1e3));return`${Math.floor(t/60)}:${String(t%60).padStart(2,`0`)}`};export{e as n,t};
