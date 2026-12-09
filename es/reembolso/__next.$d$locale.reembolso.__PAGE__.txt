@@ -1,0 +1,28 @@
+3:"$Sreact.fragment"
+4:"/goat-phone-site/_next/static/chunks/3v697ls9hzfgn.js"
+5:I[56592,["$4"],"default"]
+6:I[92395,["$4"],"default"]
+b:"/goat-phone-site/_next/static/chunks/11vtuk-9j0f6b.js"
+c:"/goat-phone-site/_next/static/chunks/1ouzlbn22b53z.js"
+d:"/goat-phone-site/_next/static/chunks/1oetkyeslrear.js"
+e:I[1306,["$b","$c","$d"],"default"]
+f:I[59086,["$4"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[59086,["$4"],"$13"]
+15:"MetadataBoundary"
+16:I[59086,["$4"],"$15"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","main",null,{"className":"mx-auto flex w-full max-w-[1320px] flex-col gap-8 px-5 pt-10 pb-6 lg:px-6 lg:pt-14","children":[["$","div",null,{"className":"flex max-w-[44rem] flex-col gap-3","children":["$undefined",["$","h1",null,{"className":"text-[clamp(2rem,3.2vw,3rem)] leading-[1.05] font-semibold tracking-[-.035em] text-balance","children":"Política de reembolso"}],["$","p",null,{"className":"text-[15px] leading-relaxed text-dim","children":"Cuándo y cómo pedir el reembolso de la licencia de Goat Phone."}]]}],["$","section",null,{"className":"flex max-w-[44rem] flex-col gap-3 rounded-3xl border border-brass/30 bg-brass/[.06] p-6","children":[["$","h2",null,{"className":"text-[15px] font-semibold text-brass","children":"Texto en preparación"}],["$","p",null,{"className":"text-[14px] leading-relaxed text-dim","children":"El texto de esta página se está preparando y se publicará aquí pronto. Mientras tanto, las dudas pueden ir a la tienda oficial en Discord."}],["$","a",null,{"href":"https://discord.gg/Pzf8NfMnnh","className":"text-[14px] font-semibold text-paper hover:underline","children":"Hablar con la tienda oficial"}]]}]]}],["$","footer",null,{"className":"mx-auto mt-auto w-full max-w-[1320px] px-5 pt-16 pb-8 lg:px-6","children":["$","div",null,{"className":"flex flex-col gap-4 border-t border-white/[.07] pt-6 text-[13px] text-dim sm:flex-row sm:items-center sm:justify-between","children":[["$","p",null,{"children":["© ",2026," Goat Phone. ","Todos los derechos reservados."]}],["$","nav",null,{"className":"flex flex-wrap gap-x-5 gap-y-2","children":[["$","$Le",null,{"href":"/es/termos","localeCookie":{"name":"NEXT_LOCALE","sameSite":"lax"},"className":"hover:text-paper","children":"Términos"}],["$","$Le",null,{"href":"/es/privacidade","localeCookie":"$a:0:1:d:r:props:children:0:1:props:children:props:children:1:props:children:0:props:localeCookie","className":"hover:text-paper","children":"Privacidad"}],["$","$Le",null,{"href":"/es/reembolso","localeCookie":"$a:0:1:d:r:props:children:0:1:props:children:props:children:1:props:children:0:props:localeCookie","className":"hover:text-paper","children":"Reembolsos"}],null]}]]}]}]],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$9"}}]]
+2:[["children",{"s":"reembolso","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"es","s":["api"]},"h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Política de reembolso · Goat Phone"}],["$","meta","1",{"name":"description","content":"Cuándo y cómo pedir el reembolso de la licencia de Goat Phone."}],["$","link","2",{"rel":"canonical","href":"https://meliodax22.github.io/goat-phone-site/es/reembolso/"}],["$","link","3",{"rel":"alternate","hrefLang":"pt-BR","href":"https://meliodax22.github.io/goat-phone-site/reembolso/"}],["$","link","4",{"rel":"alternate","hrefLang":"en","href":"https://meliodax22.github.io/goat-phone-site/en/reembolso/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://meliodax22.github.io/goat-phone-site/es/reembolso/"}],["$","link","6",{"rel":"alternate","hrefLang":"x-default","href":"https://meliodax22.github.io/goat-phone-site/reembolso/"}],["$","meta","7",{"property":"og:title","content":"Política de reembolso"}],["$","meta","8",{"property":"og:description","content":"Cuándo y cómo pedir el reembolso de la licencia de Goat Phone."}],["$","meta","9",{"property":"og:url","content":"https://meliodax22.github.io/goat-phone-site/es/reembolso/"}],["$","meta","10",{"property":"og:site_name","content":"Goat Phone"}],["$","meta","11",{"property":"og:locale","content":"es_ES"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Política de reembolso"}],["$","meta","15",{"name":"twitter:description","content":"Cuándo y cómo pedir el reembolso de la licencia de Goat Phone."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$9"}},"u":"$@18","b":"zVyMssuSbzE1w8Ar9UzIg"}
+11:null
+18:true
+9:300
+9:C
+7:"$undefined"
+17:"$undefined"
+12:"$undefined"
