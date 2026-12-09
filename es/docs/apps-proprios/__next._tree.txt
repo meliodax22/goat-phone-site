@@ -1,7 +1,8 @@
-:HL["/goat-phone-site/_next/static/chunks/0l1wl5qfifqgv.css","style"]
+:HL["/goat-phone-site/_next/static/chunks/0y4pmemnv1cfn.css","style"]
+:HL["/goat-phone-site/_next/static/chunks/2_eqjch9fx4fd.css","style"]
 :HL["/goat-phone-site/_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"oc","k":"apps-proprios","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"docs","h":262208,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"es","s":["api"]},"h":393264,"c":"$Q2"}]]
-0:{"b":"7Ynk0yBqCDz8Wzd1BMoj0","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"jFcM1CKER0okAWgPryIbK","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
