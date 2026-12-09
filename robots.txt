@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Host: https://meliodax22.github.io/goat-phone-site
+Sitemap: https://meliodax22.github.io/goat-phone-site/sitemap.xml
